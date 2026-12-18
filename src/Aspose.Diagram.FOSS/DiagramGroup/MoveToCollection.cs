@@ -1,0 +1,55 @@
+﻿namespace Aspose.Diagram
+{
+    /// <summary>
+	/// MoveTo collection. 
+	/// </summary>
+    public class MoveToCollection : Collection<MoveTo>
+    {
+        #region Private fields
+        private Node m_parent;
+        #endregion
+
+        #region Public Constructors
+        internal MoveToCollection(Node parent)
+        {
+            m_parent = parent;
+        }
+
+        #endregion
+
+        #region Public methods
+        
+        /// <summary>
+        /// Remove the MoveTo object from the collection.
+        /// </summary>
+        /// <moveTom name="moveTo"></moveTom>
+        internal void Remove(MoveTo item)
+        {
+            InnerList.Remove(item);           
+        }
+
+        
+
+        /// <summary>
+        /// Gets the element at the specified index of the element. Index can start from 1.
+        /// </summary>
+        /// <param name="IX"></param>
+        /// <returns></returns>
+        internal MoveTo GetMoveTo(int IX)
+        {
+            MoveTo ret = null;
+            foreach (MoveTo moveTo in InnerList)
+            {
+                if (moveTo.IX == IX)
+                {
+                    ret = moveTo;
+                    break;
+                }
+            }
+            return ret;
+        }
+
+        
+        #endregion
+    }
+}

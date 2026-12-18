@@ -1,0 +1,90 @@
+﻿using System;
+
+namespace Aspose.Diagram
+{
+    /// <summary>
+    /// Specifies the tab alignment.
+    /// </summary>
+    public class UIVisibility : ICloneable
+    {
+        #region Private Fields
+        private UIVisibilityValue m_Value;
+        private UnitFormulaErr m_Ufe;
+        #endregion
+
+        #region Constructors
+        /// <summary>
+        /// Constructor.
+        /// </summary>
+        /// <param name="value"></param>
+        public UIVisibility(UIVisibilityValue value)
+        {
+            m_Value = value;
+            m_Ufe = new UnitFormulaErr(MeasureConst.Undefined, ShareConst.Empty, ShareConst.Empty);
+        }
+        #endregion
+
+        #region Public Properties
+        internal bool IsDefault
+        {
+            get { return m_Value == UIVisibilityValue.Undefined && m_Ufe.IsDefault; }
+        }
+        /// <summary>
+        /// Specifies the uivisibility.
+        /// </summary>
+        public UIVisibilityValue Value
+        {
+            get { return m_Value; }
+            set { m_Value = value; }
+        }
+        /// <summary>
+        /// Specifies attributes of an element.
+        /// </summary>
+        public UnitFormulaErr Ufe
+        {
+            get { return m_Ufe; }
+        }
+
+        #endregion
+
+        #region Public Methods
+        /// <summary>
+        /// Are objects equal.
+        /// </summary>
+        /// <param name="value"></param>
+        /// <returns></returns>
+        public override bool Equals(object value)
+        {
+            bool ret = false;
+            if (value is UIVisibility)
+            {
+                UIVisibility obj = (UIVisibility)value;
+                ret = (m_Value == obj.Value) && (m_Ufe.Equals(obj.Ufe));
+
+            }
+            return ret;
+        }
+        /// <summary>
+        /// Serves as a hash function for a particular type.
+        /// </summary>
+        /// <returns></returns>
+        public override int GetHashCode()
+        {
+            return base.GetHashCode();
+        }
+        #endregion
+        #region ICloneable Members
+        /// <summary>
+        /// Creates deep copy of this instance.
+        /// </summary>
+        /// <returns></returns>
+        public object Clone()
+        {
+            UIVisibility copy = new UIVisibility(this.m_Value);
+            copy.m_Ufe = (UnitFormulaErr)this.m_Ufe.Clone();
+            return copy;
+        }
+
+        #endregion
+    }
+}

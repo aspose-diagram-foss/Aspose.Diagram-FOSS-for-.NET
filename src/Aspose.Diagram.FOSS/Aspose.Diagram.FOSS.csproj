@@ -1,0 +1,83 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFrameworks>netstandard2.0;net8.0</TargetFrameworks>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <AssemblyName>Aspose.Diagram.FOSS</AssemblyName>
+    <RootNamespace>Aspose.Diagram</RootNamespace>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|AnyCPU'">
+    <DefineConstants>TRACE;DEBUG;ASPOSE_DIAGRAM;EMBEDDED_IN;NETSTANDARD2_0;NET_8;ASPOSE_DRAWING</DefineConstants>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|AnyCPU'">
+    <DefineConstants>TRACE;RELEASE;EMBEDDED_IN;ASPOSE_DIAGRAM;RELEASE;NETSTANDARD2_0;NET_8;ASPOSE_DRAWING</DefineConstants>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Remove="Aspose.Foundation\Base\MiscUtil.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Remove="Aspose.Foundation\Pal\AsposeXmlCharType.bin" />
+    <None Remove="PresetTheme0.xml" />
+    <None Remove="PresetTheme33.xml" />
+    <None Remove="PresetTheme34.xml" />
+    <None Remove="PresetTheme35.xml" />
+    <None Remove="PresetTheme36.xml" />
+    <None Remove="PresetTheme37.xml" />
+    <None Remove="PresetTheme38.xml" />
+    <None Remove="PresetTheme39.xml" />
+    <None Remove="PresetTheme40.xml" />
+    <None Remove="PresetTheme41.xml" />
+    <None Remove="PresetTheme42.xml" />
+    <None Remove="PresetTheme43.xml" />
+    <None Remove="PresetTheme44.xml" />
+    <None Remove="PresetTheme45.xml" />
+    <None Remove="PresetTheme46.xml" />
+    <None Remove="PresetTheme47.xml" />
+    <None Remove="PresetTheme48.xml" />
+    <None Remove="PresetTheme49.xml" />
+    <None Remove="PresetTheme50.xml" />
+    <None Remove="PresetTheme51.xml" />
+    <None Remove="PresetTheme52.xml" />
+    <None Remove="PresetTheme53.xml" />
+    <None Remove="PresetTheme54.xml" />
+    <None Remove="PresetTheme55.xml" />
+    <None Remove="PresetTheme56.xml" />
+    <None Remove="PresetTheme57.xml" />
+    <None Remove="PresetTheme58.xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Aspose.Foundation\Pal\AsposeXmlCharType.bin" />
+    <EmbeddedResource Include="PresetTheme0.xml" />
+    <EmbeddedResource Include="PresetTheme33.xml" />
+    <EmbeddedResource Include="PresetTheme34.xml" />
+    <EmbeddedResource Include="PresetTheme35.xml" />
+    <EmbeddedResource Include="PresetTheme36.xml" />
+    <EmbeddedResource Include="PresetTheme37.xml" />
+    <EmbeddedResource Include="PresetTheme38.xml" />
+    <EmbeddedResource Include="PresetTheme39.xml" />
+    <EmbeddedResource Include="PresetTheme40.xml" />
+    <EmbeddedResource Include="PresetTheme41.xml" />
+    <EmbeddedResource Include="PresetTheme42.xml" />
+    <EmbeddedResource Include="PresetTheme43.xml" />
+    <EmbeddedResource Include="PresetTheme44.xml" />
+    <EmbeddedResource Include="PresetTheme45.xml" />
+    <EmbeddedResource Include="PresetTheme46.xml" />
+    <EmbeddedResource Include="PresetTheme47.xml" />
+    <EmbeddedResource Include="PresetTheme48.xml" />
+    <EmbeddedResource Include="PresetTheme49.xml" />
+    <EmbeddedResource Include="PresetTheme50.xml" />
+    <EmbeddedResource Include="PresetTheme51.xml" />
+    <EmbeddedResource Include="PresetTheme52.xml" />
+    <EmbeddedResource Include="PresetTheme53.xml" />
+    <EmbeddedResource Include="PresetTheme54.xml" />
+    <EmbeddedResource Include="PresetTheme55.xml" />
+    <EmbeddedResource Include="PresetTheme56.xml" />
+    <EmbeddedResource Include="PresetTheme57.xml" />
+    <EmbeddedResource Include="PresetTheme58.xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="System.Text.Encoding.CodePages" Version="11.0.0" />
+  </ItemGroup>
+  
+</Project>
