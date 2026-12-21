@@ -15,7 +15,7 @@ Aspose.Diagram FOSS for .NET is an MIT-licensed Microsoft Visio library for .NET
 ## Installation
 
 ```bash
-dotnet add package Aspose.Diagram.FOSS
+dotnet add package Aspose.Diagram.FOSS --version 26.12.0
 ```
 
 ## Product Links

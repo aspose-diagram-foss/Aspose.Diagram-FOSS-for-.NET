@@ -2,7 +2,7 @@
 
 All notable changes to Aspose.Diagram-FOSS-for-.NET are documented here. 
 
-## [0.1.0] - 2026-03-18
+## [26.12.0] - 2026-12-18
 
 ### Added
 
